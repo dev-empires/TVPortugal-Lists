@@ -43,6 +43,8 @@ https://kissfm.kissfmradio.cires21.com/kissfm.mp3
 https://kissfm.kissfmradio.cires21.com/hitfm.mp3
 #EXTINF:-1 tvg-id="Radiole.Radio" tvg-logo="https://graph.facebook.com/radiole/picture?width=200&height=200" group-title="Rádios",Radiolé
 https://streaming.indalteco.net/proxy/radiole?mp=/radiole.mp3
+#EXTINF:-1 tvg-id="MelodiaFM.Radio" tvg-logo="https://graph.facebook.com/tumelodiafm/picture?width=200&height=200" group-title="Rádios",Melodía FM
+https://sonic.mediatelekom.net/8020/stream
 #EXTINF:-1 tvg-id="LocaFM.Radio" tvg-logo="https://graph.facebook.com/LocaFmOficial/picture?width=200&height=200" group-title="Rádios",Loca FM
 https://s3.we4stream.com:2020/stream/locafm
 #EXTINF:-1 tvg-id="IbizaGlobalRadio.Radio" tvg-logo="https://graph.facebook.com/ibiza.radio/picture?width=200&height=200" group-title="Rádios",Ibiza Global Radio
@@ -87,8 +89,6 @@ https://eu.mdstrm.com/audio/69934495897db8e420c636a4/live.m3u8
 https://fastly.live.brightcove.com/1854461588069069227/eu-central-1/6057955885001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiZWFxNWh4LmVncmVzcy53YzQ3bTEiLCJhY2NvdW50X2lkIjoiNjA1Nzk1NTg4NTAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU3OTU1ODg1MDAxIl0sImp0aSI6IjE4NTQ0NjE1ODgwNjkwNjkyMjcifQ.RKqA-z0MRntFVph2G3tE9YzBp7vfdMXcynOKpyqvZTg/playlist-hls-dvr.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/IB3org/picture?width=200&height=200" group-title="Rádios",IB3 Ràdio
 https://icecast.ib3radio.com/ib3radio.mp3
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/LaRadioCanaria/picture?width=200&height=200" group-title="Rádios",Canarias Radio
-https://rtvc-radio.flumotion.com/rtvc-radio/radio1-high.mp3
 #EXTINF:-1 tvg-id="RadioMaria.Radio" tvg-logo="https://graph.facebook.com/RadioMariaSpa/picture?width=200&height=200" group-title="Rádios",Radio María
 https://dreamsiteradiocp2.com/proxy/rmspain1?mp=/stream
 #EXTINF:-1 tvg-logo="https://media.emisorasmusicales.net/wp-content/uploads/2020/05/11022613/activa--200x200.png" group-title="Rádios",+ Activa
