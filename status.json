@@ -1,0 +1,12 @@
+{
+  "updated_utc": "2026-12-30T04:02:25Z",
+  "ffmpeg_verified": true,
+  "portugal": {
+    "verified": 120,
+    "tested": 240
+  },
+  "spain": {
+    "verified": 100,
+    "tested": 200
+  }
+}

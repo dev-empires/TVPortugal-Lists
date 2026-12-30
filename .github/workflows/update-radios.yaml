@@ -1,0 +1,49 @@
+name: Actualizar listas de Radio verificadas (PT y ES)
+
+on:
+  schedule:
+    - cron: '0 4,16 * * *' # Dos veces al día (04:00 y 16:00 UTC)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-radios
+  cancel-in-progress: false
+
+jobs:
+  update-radios:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Asegurar ffmpeg / ffprobe para validación real de audio
+        run: |
+          if ! command -v ffprobe >/dev/null 2>&1 || ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update && sudo apt-get install -y ffmpeg
+          fi
+
+      - name: Generar y verificar radios-pt.m3u y radios-es.m3u
+        run: python3 scripts/build_radios.py
+
+      - name: Publicar listas actualizadas si hay cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add radios-pt.m3u radios-es.m3u status.json
+          if git diff --cached --quiet; then
+            echo "Sin cambios en las listas de radio."
+          else
+            git commit -m "chore: actualizar listas de radio verificadas ($(date -u +%Y-%m-%d))"
+            git push
+            curl -fsS https://purge.jsdelivr.net/gh/dev-empires/TVPortugal-Lists@main/radios-pt.m3u || true
+            curl -fsS https://purge.jsdelivr.net/gh/dev-empires/TVPortugal-Lists@main/radios-es.m3u || true
+          fi
