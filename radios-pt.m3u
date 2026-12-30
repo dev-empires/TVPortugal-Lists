@@ -9,6 +9,8 @@ https://streaming-live.rtp.pt/liveradio/antena1madeira80a/playlist.m3u8
 http://streaming-live-app.rtp.pt/liveradio/antena280a/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2022/11/antena-2-jazzin.png" group-title="Rádios",Antena 2 Jazzin
 https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2022/11/antena-2-opera.png" group-title="Rádios",Antena 2 Ópera
+https://streaming-live.rtp.pt/liveradio/antena2opera80a/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/1rcQ9sr/1-143718101410.webp" group-title="Rádios",Antena 3
 https://streaming-live.rtp.pt/liveradio/antena380a/playlist.m3u8?DVR
 #EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2022/11/antena-3-madeira.png" group-title="Rádios",Antena 3 Madeira
@@ -23,16 +25,16 @@ https://stream-icy.rayo.pt/rcbest90.aac
 https://stream-hls.bauermedia.pt/rcbest90.aac/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/wr-brasil.png" group-title="Rádios",Rádio Comercial Brasil
 https://stream-hls.bauermedia.pt/rcbrasil.aac/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/noCover.png" group-title="Rádios",Rádio Comercial By Night
-https://stream-hls.bauermedia.pt/rcsoft.aac/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2026/comercial-by-night.png" group-title="Rádios",Rádio Comercial By Night
+https://stream-icy.rayo.pt/rcsoft.aac
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/ybykwjqku6rh.png" group-title="Rádios",Rádio Comercial Dance
 https://stream-icy.bauermedia.pt/rcdance.aac
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Comercial-Kids.png" group-title="Rádios",Rádio Comercial Kids
 https://stream-hls.bauermedia.pt/rckids.aac/playlist.m3u8
 #EXTINF:-1 group-title="Rádios",Rádio Comercial Natal
 https://stream-icy.bauermedia.pt/rcxmas.aac
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/noCover.png" group-title="Rádios",Rádio Comercial One Hit Wonders
-https://stream-hls.bauermedia.pt/rchit.aac/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2026/comercial-one-hit-wonders.png" group-title="Rádios",Rádio Comercial One Hit Wonders
+https://stream-icy.rayo.pt/rchit.aac
 #EXTINF:-1 tvg-logo="https://cdn.onlineradiobox.com/img/l/6/79496.v16.png" group-title="Rádios",Rádio Comercial Rock
 https://stream-icy.bauermedia.pt/rcrock.aac
 #EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2026/comercial-santos-populares.png" group-title="Rádios",Rádio Comercial Santos Populares
@@ -49,6 +51,8 @@ https://playerservices.streamtheworld.com/api/livestream-redirect/DANCEONTHEFLOO
 https://playerservices.streamtheworld.com/api/livestream-redirect/RFM_LATINAS.mp3
 #EXTINF:-1 tvg-logo="https://rfmsite2023-images.azureedge.net/icons/favicon.ico" group-title="Rádios",RFM Rocks
 https://playerservices.streamtheworld.com/api/livestream-redirect/RFMONTHEROCK.mp3
+#EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2026/m80-80s.png" group-title="Rádios",M80 Rádio – 80s
+https://stream-icy.rayo.pt/m8080.aac
 #EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2026/m80-90s.png" group-title="Rádios",M80 Rádio – 90s
 https://stream-icy.rayo.pt/m8090.aac
 #EXTINF:-1 group-title="Rádios",M80 Rádio – Ballads
@@ -59,6 +63,8 @@ https://stream-icy.bauermedia.pt/m80indie.aac
 https://stream-icy.rayo.pt/m80natal.aac
 #EXTINF:-1 group-title="Rádios",M80 Rádio – Portugal
 https://stream-icy.bauermedia.pt/m80nacional.aac
+#EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2026/m80-rock.png" group-title="Rádios",M80 Rádio – Rock
+https://stream-icy.rayo.pt/m80rock.aac
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logod.png" group-title="Rádios",Rádio M80
 http://stream-icy.bauermedia.pt/m80.mp3
 #EXTINF:-1 tvg-logo="https://cidade.fm/favicon.ico" group-title="Rádios",Rádio Cidade FM
@@ -85,6 +91,10 @@ https://stream-icy.bauermedia.pt/smooth.mp3
 https://stream-icy.rayo.pt/smoblues.aac
 #EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2026/smooth-fm-cool.png" group-title="Rádios",Smooth FM Cool
 https://stream-icy.rayo.pt/smocool.aac
+#EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2026/smooth-fm-jazz.png" group-title="Rádios",Smooth FM Jazz
+https://stream-icy.rayo.pt/smojazz.aac
+#EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2026/smooth-fm-soul.png" group-title="Rádios",Smooth FM Soul
+https://stream-icy.rayo.pt/smoothsoul.aac
 #EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2026/smooth-fm-vocal-jazz.png" group-title="Rádios",Smooth FM Vocal Jazz
 https://stream-icy.rayo.pt/smovocaljazz.aac
 #EXTINF:-1 tvg-logo="https://bauermedia.pt/favicon.ico" group-title="Rádios",Smooth Jazz Portugal
@@ -141,6 +151,8 @@ https://centova.radio.com.pt/proxy/483?mp=/stream
 https://beach-radio.stream.laut.fm/beach-radio
 #EXTINF:-1 tvg-logo="https://i.imgur.com/THU1LOw.png" group-title="Rádios",Benfica FM
 https://default.benficaplay.cdn.videokit.cloud/out/v1/benficaplay-default/benficaplay_benficaplay-radio_08de155dbd06_audio/benficaplay_benficaplay-radio_08de155dbd06_hls/benficaplay-radio-hls.m3u8
+#EXTINF:-1 tvg-logo="https://www.1054cascais.com/img/logo_white.png" group-title="Rádios",Cascais FM 105.4
+https://play.radioregional.pt:8220/stream/2/;/stream.mp3
 #EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2026/classic-rock-portugal.png" group-title="Rádios",Classic Rock Portugal
 https://online.classicrock.pt/stream
 #EXTINF:-1 group-title="Rádios",CMR - Correio da Manhã Rádio
@@ -187,10 +199,6 @@ https://stream.zeno.fm/1wux17cbfkcuv
 http://stream.zeno.fm/4nc1mzdp81xuv
 #EXTINF:-1 group-title="Rádios",La French Radio Portugal
 https://www.radioking.com/play/lfr-portugal
-#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsonicpanel.oficialserver.com&size=128" group-title="Rádios",Lisboa
-https://sonicpanel.oficialserver.com/8058/stream
-#EXTINF:-1 group-title="Rádios",Lusophonica
-https://stream.radiojar.com/dxkmh6hv1f8uv?1651072328
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo.png" group-title="Rádios",Marcoense FM
 http://137.74.160.250:8000/;stream/1
 #EXTINF:-1 group-title="Rádios",MetalON - The Heavy
@@ -229,13 +237,5 @@ https://stream2.soundflux.eu/8438/stream
 https://centova.radio.com.pt/proxy/491?mp=/stream
 #EXTINF:-1 tvg-logo="https://player.radiocalheta.pt/static/uploads/radiocalheta/album_art.1762951317.png" group-title="Rádios",Rádio Calheta
 https://player.radiocalheta.pt/listen/radiocalheta/live
-#EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2026/radio-caminha.png" group-title="Rádios",Rádio Caminha 106.2
-https://sp0.redeaudio.com/9918/stream
 #EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Campanario&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Rádios",Radio Campanario
 https://rs2.ptservidor.com/proxy/campanario?mp=%2Fstream
-#EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2026/cantinho-da-madeira.jpg" group-title="Rádios",Rádio Cantinho da Madeira
-https://servidor16-3.brlogic.com:7150/live
-#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fserver.vendaslotus.pt&size=128" group-title="Rádios",Radio Canto Da Musica Portuguesa
-https://server.vendaslotus.pt/8024/stream
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Radio-Cascais.png" group-title="Rádios",Rádio Cascais
-https://play.radioregional.pt:8220/stream/2/;/stream.mp3
