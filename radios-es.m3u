@@ -36,7 +36,7 @@ https://streaming.indalteco.net/proxy/dial?mp=/dial.mp3
 #EXTINF:-1 tvg-id="EuropaFM.Radio" tvg-logo="https://graph.facebook.com/tueuropafm/picture?width=200&height=200" group-title="Rádios",Europa FM
 https://one.cloudstreaming.eu/proxy/europa/stream
 #EXTINF:-1 tvg-id="RockFM.Radio" tvg-logo="https://www.rockfm.fm/estaticos/apple-touch-icon-192x192.png" group-title="Rádios",Rock FM
-https://rockfm-barcelona.flumotion.com/playlist.m3u8
+https://rockfm-cope-rrcast.flumotion.com/cope/rockfm-low.mp3
 #EXTINF:-1 tvg-id="KissFm.Radio" tvg-logo="https://graph.facebook.com/kissfm.es/picture?width=200&height=200" group-title="Rádios",Kiss FM
 https://kissfm.kissfmradio.cires21.com/kissfm.mp3
 #EXTINF:-1 tvg-id="HitFM.Radio" tvg-logo="https://graph.facebook.com/hitfm.es/picture?width=200&height=200" group-title="Rádios",Hit FM

@@ -57,6 +57,8 @@ https://stream-icy.rayo.pt/m8080.aac
 https://stream-icy.rayo.pt/m8090.aac
 #EXTINF:-1 group-title="Rádios",M80 Rádio – Ballads
 https://stream-icy.bauermedia.pt/m80ballads.aac
+#EXTINF:-1 group-title="Rádios",M80 Rádio – Dance
+https://stream-icy.bauermedia.pt/m80dance.aac
 #EXTINF:-1 group-title="Rádios",M80 Rádio – Indie
 https://stream-icy.bauermedia.pt/m80indie.aac
 #EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2026/m80-natal.png" group-title="Rádios",M80 Rádio – Natal
@@ -151,8 +153,6 @@ https://centova.radio.com.pt/proxy/483?mp=/stream
 https://beach-radio.stream.laut.fm/beach-radio
 #EXTINF:-1 tvg-logo="https://i.imgur.com/THU1LOw.png" group-title="Rádios",Benfica FM
 https://default.benficaplay.cdn.videokit.cloud/out/v1/benficaplay-default/benficaplay_benficaplay-radio_08de155dbd06_audio/benficaplay_benficaplay-radio_08de155dbd06_hls/benficaplay-radio-hls.m3u8
-#EXTINF:-1 tvg-logo="https://www.1054cascais.com/img/logo_white.png" group-title="Rádios",Cascais FM 105.4
-https://play.radioregional.pt:8220/stream/2/;/stream.mp3
 #EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2026/classic-rock-portugal.png" group-title="Rádios",Classic Rock Portugal
 https://online.classicrock.pt/stream
 #EXTINF:-1 group-title="Rádios",CMR - Correio da Manhã Rádio
@@ -183,20 +183,12 @@ http://185.32.188.17:8003/stream
 https://s4.radio.co/s7e7b6c165/listen
 #EXTINF:-1 tvg-logo="https://golo.fm/favicon.ico" group-title="Rádios",GoloFM
 https://sp0.redeaudio.com/8154/stream
-#EXTINF:-1 group-title="Rádios",Gongas Radio
-https://a6.asurahosting.com:7930/radio.mp3
 #EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=HappyHardcore&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Rádios",HappyHardcore
 https://audio-edge-5bkfj.fra.h.radiomast.io/0cef93cd-5974-43b1-868e-c739e81f4f2b
 #EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fhiphopradio.pt&size=128" group-title="Rádios",Hip Hop Rádio
 https://hiphopradio.pt/stream/index.php
 #EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Iris+Fm&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Rádios",Iris Fm
 https://radios3.justweb.pt/8002/stream
-#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fsp0.redeaudio.com&size=128" group-title="Rádios",Jocavi Radio
-https://sp0.redeaudio.com/9930/stream
-#EXTINF:-1 group-title="Rádios",jovembsk dance
-https://stream.zeno.fm/1wux17cbfkcuv
-#EXTINF:-1 group-title="Rádios",JOVEMBSK MIX
-http://stream.zeno.fm/4nc1mzdp81xuv
 #EXTINF:-1 group-title="Rádios",La French Radio Portugal
 https://www.radioking.com/play/lfr-portugal
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo.png" group-title="Rádios",Marcoense FM
@@ -237,5 +229,13 @@ https://stream2.soundflux.eu/8438/stream
 https://centova.radio.com.pt/proxy/491?mp=/stream
 #EXTINF:-1 tvg-logo="https://player.radiocalheta.pt/static/uploads/radiocalheta/album_art.1762951317.png" group-title="Rádios",Rádio Calheta
 https://player.radiocalheta.pt/listen/radiocalheta/live
-#EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2026/radio-caminha.png" group-title="Rádios",Rádio Caminha 106.2
-https://sp0.redeaudio.com/9918/stream
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Campanario&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Rádios",Radio Campanario
+https://rs2.ptservidor.com/proxy/campanario?mp=%2Fstream
+#EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2026/cantinho-da-madeira.jpg" group-title="Rádios",Rádio Cantinho da Madeira
+https://servidor16-3.brlogic.com:7150/live
+#EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fserver.vendaslotus.pt&size=128" group-title="Rádios",Radio Canto Da Musica Portuguesa
+https://server.vendaslotus.pt/8024/stream
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/Radio-Cascais.png" group-title="Rádios",Rádio Cascais
+https://play.radioregional.pt:8220/stream/2/;/stream.mp3
+#EXTINF:-1 tvg-logo="http://img.sedoparking.com/templates/logos/sedo_logo.png" group-title="Rádios",Rádio Castrense
+http://centova.radio.com.pt:8431/;
