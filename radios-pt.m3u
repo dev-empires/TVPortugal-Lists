@@ -12,7 +12,7 @@ https://streaming-live.rtp.pt/liveradio/antena2jazzin80a/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2022/11/antena-2-opera.png" group-title="Rádios",Antena 2 Ópera
 https://streaming-live.rtp.pt/liveradio/antena2opera80a/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/1rcQ9sr/1-143718101410.webp" group-title="Rádios",Antena 3
-http://streaming-live-app.rtp.pt/liveradio/antena380a/playlist.m3u8
+https://streaming-live.rtp.pt/liveradio/antena380a/playlist.m3u8?DVR
 #EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2022/11/antena-3-madeira.png" group-title="Rádios",Antena 3 Madeira
 https://streaming-live.rtp.pt/liveradio/antena3madeira80a/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo_big.png" group-title="Rádios",Rádio Comercial
@@ -155,8 +155,6 @@ https://centova.radio.com.pt/proxy/483?mp=/stream
 https://beach-radio.stream.laut.fm/beach-radio
 #EXTINF:-1 tvg-logo="https://i.imgur.com/THU1LOw.png" group-title="Rádios",Benfica FM
 https://default.benficaplay.cdn.videokit.cloud/out/v1/benficaplay-default/benficaplay_benficaplay-radio_08de155dbd06_audio/benficaplay_benficaplay-radio_08de155dbd06_hls/benficaplay-radio-hls.m3u8
-#EXTINF:-1 tvg-logo="https://www.1054cascais.com/img/logo_white.png" group-title="Rádios",Cascais FM 105.4
-https://play.radioregional.pt:8220/stream/2/;/stream.mp3
 #EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2026/classic-rock-portugal.png" group-title="Rádios",Classic Rock Portugal
 https://online.classicrock.pt/stream
 #EXTINF:-1 group-title="Rádios",CMR - Correio da Manhã Rádio
@@ -229,6 +227,8 @@ http://centova.radio.com.pt:8483/;
 http://centova.radios.pt:8563/stream
 #EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2026/radio-bonfim.png" group-title="Rádios",Rádio Bonfim 104.9
 https://stream2.soundflux.eu/8438/stream
+#EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2026/radio-borba.png" group-title="Rádios",Rádio Borba 93.8
+https://centova.radio.com.pt/proxy/578?mp=/stream
 #EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2026/radio-brigantia.png" group-title="Rádios",Rádio Brigantia
 https://centova.radio.com.pt/proxy/491?mp=/stream
 #EXTINF:-1 tvg-logo="https://player.radiocalheta.pt/static/uploads/radiocalheta/album_art.1762951317.png" group-title="Rádios",Rádio Calheta
