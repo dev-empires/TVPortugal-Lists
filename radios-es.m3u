@@ -5,8 +5,6 @@ https://dispatcher.rndfnk.com/crtve/rne1/and/mp3/high
 https://dispatcher.rndfnk.com/crtve/rnerc/main/mp3/high
 #EXTINF:-1 tvg-id="RNE3.Radio" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/RNE_Radio_3_2026.svg/1280px-RNE_Radio_3_2026.svg.png" group-title="Rádios",Radio 3 (RNE)
 https://dispatcher.rndfnk.com/crtve/rner3/main/mp3/high
-#EXTINF:-1 tvg-id="Radio4RNE.Radio" tvg-logo="https://pbs.twimg.com/profile_images/1849411372498530304/xy9er_VU_200x200.jpg" group-title="Rádios",Ràdio 4 (RNE)
-https://rtvelivestream.rtve.es/rtvesec/rne/rne_r4_main.m3u8
 #EXTINF:-1 tvg-id="RNE5.Radio" tvg-logo="https://pbs.twimg.com/profile_images/2116820353640964096/JDGVKMUL_200x200.jpg" group-title="Rádios",Radio 5 (RNE)
 https://dispatcher.rndfnk.com/crtve/rne5/mad/mp3/high
 #EXTINF:-1 tvg-logo="https://assets.radioplayer.org/724/724505/600/600/kywx5mfr.png" group-title="Rádios",Radio Exterior (RNE)
@@ -36,7 +34,7 @@ https://streaming.indalteco.net/proxy/dial?mp=/dial.mp3
 #EXTINF:-1 tvg-id="EuropaFM.Radio" tvg-logo="https://graph.facebook.com/tueuropafm/picture?width=200&height=200" group-title="Rádios",Europa FM
 https://one.cloudstreaming.eu/proxy/europa/stream
 #EXTINF:-1 tvg-id="RockFM.Radio" tvg-logo="https://www.rockfm.fm/estaticos/apple-touch-icon-192x192.png" group-title="Rádios",Rock FM
-https://rockfm-cope-rrcast.flumotion.com/cope/rockfm-low.mp3
+https://rockfm-barcelona.flumotion.com/playlist.m3u8
 #EXTINF:-1 tvg-id="KissFm.Radio" tvg-logo="https://graph.facebook.com/kissfm.es/picture?width=200&height=200" group-title="Rádios",Kiss FM
 https://kissfm.kissfmradio.cires21.com/kissfm.mp3
 #EXTINF:-1 tvg-id="HitFM.Radio" tvg-logo="https://graph.facebook.com/hitfm.es/picture?width=200&height=200" group-title="Rádios",Hit FM
@@ -199,3 +197,5 @@ https://streams.cbnradio.com/contemporary-128K
 https://streams.cbnradio.com/country-128K
 #EXTINF:-1 tvg-logo="https://www1.cbn.com/sites/all/libraries/radio/img/cross-countrychristmas300x300.jpg" group-title="Rádios",CBN Cross Country Christmas
 https://streams.cbnradio.com/country-christmas-128K
+#EXTINF:-1 tvg-logo="https://www1.cbn.com/sites/all/libraries/radio/img/fiestahoy300x300.jpg" group-title="Rádios",CBN Fiesta Hoy
+https://streams.cbnradio.com/fiesta-hoy-128K
