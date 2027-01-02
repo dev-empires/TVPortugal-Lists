@@ -91,8 +91,6 @@ https://fastly.live.brightcove.com/1854461588069069227/eu-central-1/605795588500
 https://icecast.ib3radio.com/ib3radio.mp3
 #EXTINF:-1 tvg-id="RadioMaria.Radio" tvg-logo="https://graph.facebook.com/RadioMariaSpa/picture?width=200&height=200" group-title="Rádios",Radio María
 https://dreamsiteradiocp2.com/proxy/rmspain1?mp=/stream
-#EXTINF:-1 tvg-logo="https://media.emisorasmusicales.net/wp-content/uploads/2020/05/11022613/activa--200x200.png" group-title="Rádios",+ Activa
-https://stream.emisorasmusicales.net/radio/8110/mas-activa.mp3
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/masbuenafm/picture?width=200&height=200" group-title="Rádios",+Buena FM
 https://sonic.mediatelekom.net/8156/stream
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/06AmIbizaUndergroundRadio/picture?width=200&height=200" group-title="Rádios",06AM Ibiza Underground Radio
@@ -107,8 +105,6 @@ https://app.sonicpanelradio.com/8072/stream
 http://185.23.192.118:8010/;stream.mp3
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/999VlcRadio/picture?width=200&height=200" group-title="Rádios",99.9 Valencia Radio
 https://stream1.solstreaming.com:8112/stream
-#EXTINF:-1 tvg-logo="https://graph.facebook.com/activafm.radiomusical/picture?width=200&height=200" group-title="Rádios",Activa FM
-https://stream.emisorasmusicales.net/radio/8000/activafm.mp3
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/ActualityFM.es/picture?width=200&height=200" group-title="Rádios",Actuality FM
 https://streaming0103.sonicpanelradio.com/8248/stream
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/altafulla.radio/picture?width=200&height=200" group-title="Rádios",Altafulla Ràdio
@@ -147,8 +143,6 @@ https://s2.radio.co/sd9da54aa0/listen
 https://stream.beachgrooves.com:9000/stream
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/betevecat/picture?width=200&height=200" group-title="Rádios",betevé ràdio
 https://cdnapisec.kaltura.com/p/2346171/sp/234617100/playManifest/entryId/0_qzjz9cja/format/applehttp/.m3u8?referrer=aHR0cHM6Ly9iZXRldmUuY2F0
-#EXTINF:-1 tvg-logo="https://media.emisorasmusicales.net/wp-content/uploads/2020/03/04134801/logo-BIKINI-FM-web-1.png" group-title="Rádios",Bikini FM
-https://stream.emisorasmusicales.net/radio/8030/bikinifm.mp3
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/bilbohiria/picture?width=200&height=200" group-title="Rádios",Bilbo Hiria Irratia
 https://server8.emitironline.com:18392/stream
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/BizkaiaIrratia/picture?width=200&height=200" group-title="Rádios",Bizkaia Irratia
@@ -181,6 +175,8 @@ https://stream.zeno.fm/jndgdm0esn9vv
 https://cantabria.radioca.st/stream
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/capitalradiob/picture?width=200&height=200" group-title="Rádios",Capital Radio
 https://mdstrm.com/audio/67d2a8685ae4234de49e40f6/live.m3u8
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2089643893553831936/C-bJw3KZ_200x200.jpg" group-title="Rádios",Capital Radio Valencia
+https://mdstrm.com/audio/67e287c809f9212593c3a7c5/live.m3u8
 #EXTINF:-1 tvg-logo="https://graph.facebook.com/CARAVACARADIO/picture?width=200&height=200" group-title="Rádios",Caravaca Radio
 http://84.232.12.14:8000/caravacaradio
 #EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/520332074147123200/pzYkTYHB_200x200.jpeg" group-title="Rádios",Carrusel FM
@@ -199,3 +195,7 @@ https://streams.cbnradio.com/country-128K
 https://streams.cbnradio.com/country-christmas-128K
 #EXTINF:-1 tvg-logo="https://www1.cbn.com/sites/all/libraries/radio/img/fiestahoy300x300.jpg" group-title="Rádios",CBN Fiesta Hoy
 https://streams.cbnradio.com/fiesta-hoy-128K
+#EXTINF:-1 tvg-logo="https://www1.cbn.com/sites/all/libraries/radio/img/gospel300x300.jpg" group-title="Rádios",CBN Gospel
+https://streams.cbnradio.com/gospel-128K
+#EXTINF:-1 tvg-logo="https://www1.cbn.com/sites/all/libraries/radio/img/news300x300.jpg" group-title="Rádios",CBN News
+https://streams.cbnradio.com/news-128K

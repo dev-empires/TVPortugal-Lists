@@ -115,14 +115,6 @@ https://play.radioregional.pt:8210/stream/2/;/stream.mp3
 http://link.radios.pt/amalia?1487014253471.mp3
 #EXTINF:-1 tvg-logo="https://batida.fm/images/fbcover.jpg" group-title="Rádios",Batida FM
 https://stream-icy.rayo.pt/batidafm.mp3?direct=true
-#EXTINF:-1 group-title="Rádios",Rádio RTP África
-https://streaming-live.rtp.pt/liveradio/rdpafrica80a/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/radiolusitania.png" group-title="Rádios",Rádio RTP Lusitânia
-https://streaming-live.rtp.pt/liveradio/lusitania80a/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/antena1fado.png" group-title="Rádios",Rádio RTP Fado
-https://streaming-live.rtp.pt/liveradio/antena1fado80a/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/logo_RadioZigZag.png" group-title="Rádios",Rádio RTP Zig Zag
-https://streaming-live.rtp.pt/liveradio/zigzag80a/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://www.1054cascais.com/img/cover.jpg" group-title="Rádios",105.4 Cascais - O Rock da Linha
 https://play.radioregional.pt:8220/stream/2/;;/stream.mp3
 #EXTINF:-1 tvg-logo="https://static.wixstatic.com/media/aafaca_063ee918224540c5b309bdb5d41898b5~mv2.png" group-title="Rádios",4DJ 4Drive Jazz
@@ -155,6 +147,8 @@ https://centova.radio.com.pt/proxy/483?mp=/stream
 https://beach-radio.stream.laut.fm/beach-radio
 #EXTINF:-1 tvg-logo="https://i.imgur.com/THU1LOw.png" group-title="Rádios",Benfica FM
 https://default.benficaplay.cdn.videokit.cloud/out/v1/benficaplay-default/benficaplay_benficaplay-radio_08de155dbd06_audio/benficaplay_benficaplay-radio_08de155dbd06_hls/benficaplay-radio-hls.m3u8
+#EXTINF:-1 tvg-logo="https://www.1054cascais.com/img/logo_white.png" group-title="Rádios",Cascais FM 105.4
+https://play.radioregional.pt:8220/stream/2/;/stream.mp3
 #EXTINF:-1 tvg-logo="https://www.celsoazevedo.com/files/2026/classic-rock-portugal.png" group-title="Rádios",Classic Rock Portugal
 https://online.classicrock.pt/stream
 #EXTINF:-1 group-title="Rádios",CMR - Correio da Manhã Rádio
@@ -181,8 +175,6 @@ https://stream3.svrdedicado.org/8212/stream
 https://eu10.fastcast4u.com/famaradio
 #EXTINF:-1 tvg-logo="https://cdn.shopk.it/assets/logo/shopkit-abbr-black-64x64.png" group-title="Rádios",FOQO
 http://185.32.188.17:8003/stream
-#EXTINF:-1 tvg-logo="https://www.radiofutura.pt/favicon.ico" group-title="Rádios",FUTURA - Rádio de Autor
-https://s4.radio.co/s7e7b6c165/listen
 #EXTINF:-1 tvg-logo="https://golo.fm/favicon.ico" group-title="Rádios",GoloFM
 https://sp0.redeaudio.com/8154/stream
 #EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=HappyHardcore&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Rádios",HappyHardcore
@@ -239,3 +231,11 @@ https://rs2.ptservidor.com/proxy/campanario?mp=%2Fstream
 https://servidor16-3.brlogic.com:7150/live
 #EXTINF:-1 tvg-logo="https://t2.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE%2CSIZE%2CURL&url=http%3A%2F%2Fserver.vendaslotus.pt&size=128" group-title="Rádios",Radio Canto Da Musica Portuguesa
 https://server.vendaslotus.pt/8024/stream
+#EXTINF:-1 tvg-logo="http://img.sedoparking.com/templates/logos/sedo_logo.png" group-title="Rádios",Rádio Castrense
+http://centova.radio.com.pt:8431/;
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Clube&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Rádios",Radio Clube
+https://audio.serv.pt/8020/stream.mp3?_=6
+#EXTINF:-1 group-title="Rádios",Rádio Clube de Grândola
+http://link.radios.pt/rcg
+#EXTINF:-1 tvg-logo="https://ui-avatars.com/api/?name=Radio+Clube+de+Grandola+-+RCG&background=1d4f91&color=fff&size=128&format=png&rounded=true&bold=true" group-title="Rádios",Radio Clube de Grandola - RCG
+https://centova.radios.com.pt/proxy/474?mp=%2Fstream
